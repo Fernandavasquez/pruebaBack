@@ -18,6 +18,7 @@ class User {
     email: string;
 
     @Column({type: 'varchar', length: 255})
+    
      @ApiProperty()
     edad: number;
   

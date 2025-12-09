@@ -1,4 +1,4 @@
-import {IsEmail, IsNumber, IsNotEmpty, Min, IsOptional, IsString, IsUrl, MaxLength, MinLength} from 'class-validator';
+import {IsEmail, IsNumber, IsNotEmpty, Min, IsOptional, IsString, IsUrl, MaxLength, MinLength, IsPositive} from 'class-validator';
 
 export default class CreateUserDto {
     @IsString()
@@ -14,10 +14,8 @@ export default class CreateUserDto {
     
     @IsNumber()
     @IsNotEmpty({ message: 'La edad no debe estar vacío' })
-    @Min(18, { message: 'La edad mínima permitida es 18 años' })
     edad: number;
    
    
-  
-    
+
 }
